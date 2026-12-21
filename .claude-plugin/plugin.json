@@ -1,0 +1,9 @@
+{
+  "name": "plandalf",
+  "version": "1.0.0",
+  "description": "Design, edit and install Plandalf checkouts, products, prices and deadline timers from Claude Code",
+  "author": { "name": "Plandalf", "url": "https://plandalf.com" },
+  "homepage": "https://plandalf.com/docs/api/mcp",
+  "repository": "https://github.com/plandalf/mcp",
+  "keywords": ["checkout", "stripe", "ecommerce", "payments", "mcp"]
+}

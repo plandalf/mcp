@@ -1,0 +1,12 @@
+{
+  "name": "plandalf",
+  "description": "Plandalf's Claude Code plugin",
+  "owner": { "name": "Plandalf", "url": "https://plandalf.com" },
+  "plugins": [
+    {
+      "name": "plandalf",
+      "source": "./",
+      "description": "Design, edit and install Plandalf checkouts from Claude Code"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "plandalf": {
+      "type": "http",
+      "url": "https://admin.plandalf.dev/mcp"
+    }
+  }
+}

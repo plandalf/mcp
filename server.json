@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.plandalf/checkouts",
+  "description": "Design, edit and install Plandalf checkouts, products, prices and deadline timers from your agent.",
+  "title": "Plandalf",
+  "version": "1.0.0",
+  "websiteUrl": "https://plandalf.com/docs/api/mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://admin.plandalf.dev/mcp"
+    }
+  ]
+}
